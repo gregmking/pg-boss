@@ -68,14 +68,16 @@ Nothing is owed for the time between.
 
 Polar, the seller of record, handles refunds. A payment is refunded in these cases:
 
-- An annual renewal is refunded in full when the subscription is cancelled within 30 days of the
-  renewal's charge. Write to [support@pgboss.io](mailto:support@pgboss.io) to cancel the
-  subscription and ask for the refund. The subscription ends with the refund.
+- Every annual payment is refunded in full when the subscription is cancelled within 30 days of its
+  charge.
+- Every monthly payment is refunded in full when the subscription is cancelled within 7 days of its
+  charge.
 - Applicable law requires the refund, or [`LICENSE`](https://npm.pgboss.io/terms) provides for it.
 
-Monthly payments and the first year of an annual subscription aren't refunded otherwise. Polar's
-buyer terms can give further refund rights, which the license doesn't override. A refunded period
-doesn't count toward the 12 months in the table above.
+To cancel within those windows and get the refund, write to
+[support@pgboss.io](mailto:support@pgboss.io). The subscription ends with the refund. Other payments
+aren't refunded. Polar's buyer terms can give further refund rights, which the license doesn't
+override. A refunded period doesn't count toward the 12 months in the table above.
 
 ## Access grants
 

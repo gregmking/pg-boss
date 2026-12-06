@@ -64,10 +64,23 @@ pg-boss release and still retries, cancels and resumes a job.
 An organization that subscribes again can install new versions, starting from the current release.
 Nothing is owed for the time between.
 
+## Refunds
+
+Polar, the seller of record, handles refunds. A payment is refunded in these cases:
+
+- An annual renewal is refunded in full when the subscription is cancelled within 30 days of the
+  renewal's charge. Write to [support@pgboss.io](mailto:support@pgboss.io) to cancel the
+  subscription and ask for the refund. The subscription ends with the refund.
+- Applicable law requires the refund, or [`LICENSE`](https://npm.pgboss.io/terms) provides for it.
+
+Monthly payments and the first year of an annual subscription aren't refunded otherwise. Polar's
+buyer terms can give further refund rights, which the license doesn't override. A refunded period
+doesn't count toward the 12 months in the table above.
+
 ## Access grants
 
-An organization can also receive Pro without a purchase, for example as a pg-boss sponsor or for a
-trial. An access grant comes with its own license key. The [install steps](./install.md#install-with-the-cli) are
+An organization can also receive Pro without a purchase, for example for a trial. An access grant
+comes with its own license key. The [install steps](./install.md#install-with-the-cli) are
 the same as for a purchase. The grant lasts until the license key expires or is revoked, and it can
 be revoked at any time. The conditions sent with the license key can also change.
 
